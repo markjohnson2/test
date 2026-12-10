@@ -15,7 +15,7 @@ data cases_req;
 set cases;
 length age_new $20.;
 if age >= 5 and age =< 11 then age_new = '5 to 11';
-else if age >= 12 and age <= 49 then age_new = '18 to 49';
+else if age >= 18 and age <= 49 then age_new = '18 to 49';
 run;
 
 
